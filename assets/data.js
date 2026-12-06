@@ -231,6 +231,12 @@ const SITE_DATA = {
   // ------------------------------------------------------------
   certifications: [
     {
+      name: "Claude Certified Associate - Foundations",
+      issuer: "Anthropic",
+      year: "2026",
+      link: "https://www.credly.com/badges/5f6660e7-bd39-4a03-bdd5-31a0e4f91cde"
+    },
+    {
       name: "Al Fluency Framework & Foundations",
       issuer: "Anthropic",
       year: "2026",
