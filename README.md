@@ -1,213 +1,127 @@
+
 # Hafis Sabeer — Personal Portfolio
 
-A responsive personal portfolio website showcasing my experience, skills, projects, certifications, and software engineering work across **development, QA, and test automation**.
+![Portfolio Preview](assets/og-image.png)
 
-The portfolio is designed as a lightweight static website with no build process or framework dependency, making it simple to maintain and deploy.
+A responsive personal portfolio showcasing my professional experience, technical skills, projects, certifications, and continuous learning across IT infrastructure, networking, technical support, software quality engineering, and test automation.
 
-## ✨ Features
+Built as a lightweight static website using HTML, CSS, and JavaScript, without framework dependencies or a build process.
 
-### 👨‍💻 Professional Profile
+## Live Website
 
-* Introduction and professional summary
-* Development and QA-focused experience
-* Technical skills and tools
-* Career journey
-* Education and certifications
+[Explore my portfolio](https://haafiiz.github.io/PersonalPortfolio/)
 
-### 🚀 Projects
+## About Me
 
-Showcase of selected personal and technical projects, including:
+I am a Computer Science and Engineering graduate with around two years of enterprise software quality engineering experience at Cognizant.
 
-* Job Application Tracker
-* Fuel at Door Step
-* Playwright automation projects
-* Other software development and testing projects
+My professional experience includes application troubleshooting, functional testing, test automation, API validation, database testing, and CI/CD integration.
 
-Each project can include:
+I am expanding my technical knowledge through independent learning and practical projects focused on IT infrastructure, networking, technical support, and system administration.
 
-* Project description
-* Technologies used
-* GitHub repository
-* Live demo
+## Professional Focus Areas
 
-### 🧪 QA & Automation
+- IT Infrastructure and Networking
+- Technical Support and Troubleshooting
+- Operating Systems and System Administration
+- Software Quality Engineering
+- Test Automation
+- API and Database Testing
+- Software Development and DevOps
 
-The portfolio highlights experience across:
+## Portfolio Features
 
-* Functional testing
-* API testing
-* UI automation
-* Selenium
-* Playwright
-* REST Assured
-* Postman
-* TestNG
-* Cucumber / BDD
-* CI/CD with Jenkins
+- Responsive layouts for desktop, tablet, and mobile devices
+- Professional introduction and career overview
+- Categorized technical skills
+- Project showcase with development status
+- Automation and quality engineering workflow
+- Professional experience with measurable achievements
+- Education and certification showcase
+- GitHub profile and repository links
+- Resume viewing and downloading
+- Functional contact form with email delivery
+- Career availability and relocation information
+- Smooth scrolling and active navigation indicators
+- Mobile-friendly navigation
+- Custom SVG favicon
+- SEO and social sharing metadata
+- Custom Open Graph preview image
 
-### 💻 Development
+## Featured Projects
 
-The portfolio also presents development-focused skills and projects using:
+| Project | Category | Status |
+| --- | --- | --- |
+| QualityForge | Software Engineering & Test Automation | In Progress |
+| Job Application Tracker | Software Development | Completed |
+| Fuel at Doorstep | Web Development | Completed |
+| Enterprise Network Simulation | Networking | Planned |
+| Windows Server & Active Directory Lab | IT Infrastructure | Planned |
+| IT Helpdesk & Troubleshooting Lab | Technical Support | Planned |
 
-* Java
-* JavaScript
-* Python
-* HTML
-* CSS
-* REST APIs
-* SQL
-* Git & GitHub
+Planned projects represent future hands-on learning initiatives and are not presented as completed implementations.
 
-### 📜 Certifications & Education
+## Technology Stack
 
-Dedicated sections for:
+| Category | Technology |
+| --- | --- |
+| Structure | HTML5 |
+| Styling | CSS3 |
+| Functionality | Vanilla JavaScript |
+| Content Management | JavaScript Data Configuration |
+| Contact Form | Formspree |
+| Typography | Google Fonts |
+| Graphics | SVG and PNG |
+| Hosting | GitHub Pages |
+| Version Control | Git and GitHub |
 
-* Academic background
-* Professional certifications
-* Relevant coursework
-* Learning achievements
-
-### 📬 Contact
-
-A contact section allows visitors and recruiters to get in touch directly.
-
-The form can be connected to a service such as Formspree or EmailJS, or to a custom backend.
-
-### 📱 Responsive Design
-
-The portfolio is designed to provide a consistent experience across:
-
-* Desktop
-* Tablet
-* Mobile
-
-## 🛠️ Tech Stack
-
-| Category        | Technologies   |
-| --------------- | -------------- |
-| Structure       | HTML5          |
-| Styling         | CSS3           |
-| Functionality   | JavaScript     |
-| Data            | JavaScript     |
-| Deployment      | Static hosting |
-| Version Control | Git / GitHub   |
-
-## 📁 Project Structure
+## Project Structure
 
 ```text
 PersonalPortfolio/
-│
 ├── assets/
 │   ├── data.js
 │   ├── script.js
-│   └── styles.css
-│
+│   ├── styles.css
+│   ├── favicon.svg
+│   ├── og-image.svg
+│   └── og-image.png
+├── resume/
+│   └── Hafis_Sabeer_SDET.pdf
 ├── index.html
-├── README.md
-└── resume/
-    └── Hafis-Sabeer-Resume.pdf
+└── README.md
 ```
 
-### `index.html`
+### File Responsibilities
 
-Contains the main page structure and portfolio sections.
+| File | Purpose |
+| --- | --- |
+| `index.html` | Main page structure, sections, and metadata |
+| `assets/data.js` | Portfolio content and configuration |
+| `assets/script.js` | Dynamic rendering, navigation, and interactive functionality |
+| `assets/styles.css` | Visual design, layouts, animations, and responsive styling |
+| `assets/favicon.svg` | Custom browser tab icon |
+| `assets/og-image.svg` | Editable social preview image source |
+| `assets/og-image.png` | Social sharing preview image |
+| `resume/` | Downloadable professional resume files |
 
-### `assets/styles.css`
+## Running Locally
 
-Contains the complete visual design, responsive styles, layouts, and design tokens.
+No package installation, framework, or build process is required.
 
-### `assets/data.js`
-
-Contains the portfolio content, including:
-
-* Profile information
-* Skills
-* Projects
-* Certifications
-* Education
-* Career timeline
-* GitHub repositories
-* Contact information
-
-### `assets/script.js`
-
-Handles:
-
-* Dynamic content rendering
-* Navigation
-* Scrolling behavior
-* Interactive elements
-* Contact form behavior
-
-## ⚙️ Updating the Portfolio
-
-Most portfolio content can be updated from:
-
-```text
-assets/data.js
-```
-
-Projects, skills, certifications, career information, GitHub repositories, and profile information are maintained through the data configuration.
-
-To add a new project, add an entry to the `projects` collection.
-
-To add a certification, add an entry to the `certifications` collection.
-
-To add a GitHub project, add it to the featured repositories collection.
-
-No changes to the HTML structure are normally required.
-
-## 📄 Resume
-
-The portfolio can display a downloadable resume.
-
-Place the resume at:
-
-```text
-resume/Hafis-Sabeer-Resume.pdf
-```
-
-The resume path can also be configured through the portfolio data.
-
-## 📬 Contact Form
-
-The portfolio includes a contact form for visitors to send messages.
-
-The frontend currently handles the form interaction. For production use, the form can be connected to:
-
-* Formspree
-* EmailJS
-* A custom backend API
-
-No sensitive API credentials should be stored directly in the frontend.
-
-## 🚀 Running Locally
-
-This is a static website and does not require a build step.
-
-### Option 1 — Open directly
-
-Clone the repository:
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/haafiiz/PersonalPortfolio.git
 ```
 
-Navigate into the project:
+### 2. Navigate to the project directory
 
 ```bash
 cd PersonalPortfolio
 ```
 
-Open:
-
-```text
-index.html
-```
-
-in a browser.
-
-### Option 2 — Local development server
+### 3. Start a local development server
 
 Using Python:
 
@@ -215,57 +129,100 @@ Using Python:
 python3 -m http.server 8000
 ```
 
-Then open:
+Open the following URL in your browser:
 
 ```text
 http://localhost:8000
 ```
 
-## 🌐 Deployment
+Alternatively, the website can be previewed using the Live Server extension in Visual Studio Code.
 
-Because the project is a static website, it can be deployed to platforms such as:
+## Content Management
 
-* GitHub Pages
-* Netlify
-* Vercel
-* Any static web hosting service
+Most portfolio content is maintained in:
 
-No backend server or build pipeline is required for the current version.
+```text
+assets/data.js
+```
 
-## 🎯 Purpose
+This separates portfolio content from presentation and functionality, making the website easier to maintain and extend.
 
-This portfolio was built to provide a central place to showcase my:
+The HTML, CSS, and JavaScript files can be updated independently when introducing new sections, layouts, or interactive features.
 
-* Professional experience
-* Software development projects
-* QA and test automation experience
-* Technical skills
-* Certifications
-* GitHub work
-* Resume and contact information
+## Resume
 
-The goal is to present a broader software engineering profile covering both **building software and ensuring software quality**.
+The portfolio provides options to view and download my professional resume.
 
-## 🔮 Future Improvements
+Resume files are maintained in the `resume/` directory.
 
-Potential improvements include:
+Additional role-specific resumes may be introduced as my professional profile evolves.
 
-* Enhanced project case studies
-* Blog / technical articles
-* Project filtering
-* GitHub activity integration
-* Improved contact form backend
-* Accessibility improvements
-* Performance and SEO enhancements
+## Contact Form
 
-## 👤 Author
+The contact form is integrated with Formspree to deliver visitor messages directly to my email inbox.
+
+The implementation supports:
+
+- Required field validation
+- Email format validation
+- Optional subject
+- Asynchronous form submission
+- Loading state
+- Duplicate submission prevention while a request is pending
+- Success and error feedback
+- Network failure handling
+- Form reset after successful submission
+
+No private API credentials are stored in the frontend.
+
+Anyone reusing this project should configure their own Formspree endpoint before deploying.
+
+## SEO and Social Sharing
+
+The website includes:
+
+- Descriptive page title and metadata
+- Canonical URL
+- Open Graph metadata
+- Twitter/X large image card metadata
+- Custom favicon
+- Social preview image with dimensions of 1200 × 630 pixels
+- Alternative text for social preview images
+
+The social preview image is maintained as an editable SVG and exported as PNG for broader platform compatibility.
+
+## Deployment
+
+The portfolio is hosted using GitHub Pages.
+
+As a static website, it does not require a dedicated application server, database, or build pipeline.
+
+The website can also be deployed to other static hosting platforms.
+
+Custom domain support can be configured in the future.
+
+## Future Improvements
+
+- Complete IT infrastructure and networking lab projects
+- Expand QualityForge with additional functionality and automation
+- Publish detailed technical project case studies
+- Introduce role-specific resumes
+- Add technical articles and learning documentation
+- Improve accessibility and performance
+- Introduce automated portfolio regression tests
+- Configure a custom domain
+
+## Contact
 
 **Hafis Sabeer**
 
-Software Engineer | QA Automation | Software Development
+IT & Technology Professional
 
-GitHub: https://github.com/haafiiz
+- Email: [hafis.sabeer3@gmail.com](mailto:hafis.sabeer3@gmail.com)
+- LinkedIn: [Hafis Sabeer](https://www.linkedin.com/in/hafis-sabeer/)
+- GitHub: [@haafiiz](https://github.com/haafiiz)
+- Portfolio: [Personal Portfolio](https://haafiiz.github.io/PersonalPortfolio/)
 
-## 📌 Repository
+---
 
-[View the source code on GitHub](https://github.com/haafiiz/PersonalPortfolio)
+Designed, developed, and maintained by Hafis Sabeer.

@@ -18,211 +18,386 @@ const SITE_DATA = {
   // ------------------------------------------------------------
   profile: {
     name: "Hafis Sabeer",
-    title: "Software Engineer",
-    headline: "Building software, automating quality, and solving real-world problems.",
-    intro: "I’m a software engineer with experience in application development, automation, APIs, and CI/CD. I build practical software solutions while using automation and quality engineering to make applications more reliable, maintainable, and scalable.",
+    title: "IT & Technology Professional",
+    headline: "Exploring technology through troubleshooting, networking, automation, and quality engineering.",
+    intro: "Computer Science graduate with around 2 years of enterprise technology experience at Cognizant. Experienced in software quality engineering, application troubleshooting, test automation, API validation, and database testing, with a growing focus on IT infrastructure, networking, and system administration.",
     email: "hafis.sabeer3@gmail.com",
     github: "https://github.com/haafiiz",
     linkedin: "https://www.linkedin.com/in/hafis-sabeer/",
-    resumePath: "resume/Hafis_Sabeer.pdf",
+    resumePath: "resume/Hafis_Sabeer_SDET.pdf",
     location: "Kochi, India"
   },
+
+  // ------------------------------------------------------------
+  // RESUMES
+  // ------------------------------------------------------------
+  resumes: [
+    {
+      title: "IT Infrastructure & Support",
+      description: "Focused on IT support, technical troubleshooting, networking fundamentals, operating systems, and system administration.",
+      icon: "network",
+      tags: [
+        "IT Support",
+        "Networking",
+        "IT Operations"
+      ],
+      path: null
+    },
+    {
+      title: "Software Quality & Engineering",
+      description: "Focused on enterprise software testing, test automation, API validation, database testing, and quality engineering.",
+      icon: "automation",
+      tags: [
+        "SDET",
+        "QA Engineering",
+        "Test Automation"
+      ],
+      path: "resume/Hafis_Sabeer_SDET.pdf"
+    }
+  ],
 
   // ------------------------------------------------------------
   // ABOUT — summary card
   // ------------------------------------------------------------
   aboutSummary: [
-    { label: "Role", value: "QA / Test Automation Engineer" },
-    { label: "Focus", value: "UI & API Automation" },
-    { label: "Languages", value: "Java, JavaScript/TypeScript, Python" },
+    { label: "Professional Role", value: "SDET at Cognizant" },
+    { label: "Experience", value: "2+ Years" },
+    { label: "Primary Interest", value: "IT Infrastructure & Support" },
+    { label: "Networking", value: "TCP/IP, DNS, DHCP, NAT, VLAN" },
+    { label: "Operating Systems", value: "Windows & Linux Fundamentals" },
     { label: "Automation", value: "Playwright, Selenium" },
-    { label: "API", value: "REST Assured, Postman" },
-    { label: "CI/CD", value: "Jenkins" },
-    { label: "Version Control", value: "Git / GitHub" },
-    { label: "Database", value: "SQL / MySQL" }
+    { label: "Programming", value: "Java, JavaScript, Python" },
+    { label: "API & Database", value: "REST Assured, Postman, SQL" }
   ],
 
   aboutParagraphs: [
-    "My approach to software engineering goes beyond simply making applications work — I focus on building reliable, maintainable, and well-tested software. I enjoy working across development, automation, APIs, and CI/CD to solve problems and create better engineering workflows.",
+    "I'm an IT and Technology Professional with a Computer Science background and around 2 years of experience at Cognizant, working in enterprise software quality engineering.",
 
-    "I have experience building applications and working with technologies such as Java, Python, JavaScript/TypeScript, SQL, and web frameworks. Alongside development, I use Playwright, Selenium, REST Assured, and Postman to automate UI and API testing, while integrating test suites with Jenkins for continuous validation.",
+    "My professional experience includes application troubleshooting, understanding enterprise workflows, investigating defects, validating APIs, working with databases, and collaborating with cross-functional technical teams.",
 
-    "I see development and testing as two parts of the same engineering process. Whether I'm building a feature, developing an API, automating a workflow, or validating a release, my goal is to create software that is reliable, maintainable, and ready for real-world use."
+    "Alongside my software engineering experience, I'm expanding my knowledge of IT infrastructure, networking, operating systems, and system administration. My areas of interest include TCP/IP networking, IP addressing, DNS, DHCP, NAT, VLAN fundamentals, Windows troubleshooting, and Linux administration.",
+
+    "I enjoy solving technical problems, understanding how systems communicate, and continuously developing practical skills across different areas of IT. I'm currently exploring opportunities in IT Support, Desktop Support, Network Support, IT Operations, and Software Quality Engineering."
   ],
 
   // ------------------------------------------------------------
   // SKILLS
   // ------------------------------------------------------------
+
   skillCategories: [
     {
-      category: "Test Automation",
+      category: "IT Infrastructure & Networking",
+      icon: "network",
+      experience: "Foundational Knowledge",
+      skills: [
+        "TCP/IP",
+        "IPv4 Addressing",
+        "Subnetting & CIDR",
+        "Public & Private IP",
+        "DNS",
+        "DHCP",
+        "NAT",
+        "VLAN Fundamentals",
+        "LAN/WAN",
+        "Router & Switch Fundamentals",
+        "Cisco Packet Tracer"
+      ]
+    },
+    {
+      category: "Operating Systems & IT Support",
+      icon: "computer",
+      experience: "Foundational Knowledge",
+      skills: [
+        "Windows Troubleshooting",
+        "Linux Fundamentals",
+        "Command Line",
+        "Hardware & Software Troubleshooting",
+        "User Accounts & Permissions",
+        "System Administration Fundamentals"
+      ]
+    },
+    {
+      category: "Software Quality & Automation",
       icon: "automation",
-      skills: ["Playwright", "Selenium", "JUnit", "TestNG"]
+      experience: "Professional Experience",
+      skills: [
+        "Playwright",
+        "Selenium",
+        "TypeScript",
+        "JavaScript",
+        "Java",
+        "Python",
+        "TestNG",
+        "Cucumber BDD",
+        "Page Object Model"
+      ]
     },
     {
-      category: "API Testing",
-      icon: "api",
-      skills: ["REST Assured", "Postman", "REST APIs"]
-    },
-    {
-      category: "Programming",
-      icon: "code",
-      skills: ["Java", "JavaScript", "TypeScript", "Python"]
-    },
-    {
-      category: "CI/CD & DevOps",
-      icon: "pipeline",
-      skills: ["Jenkins", "Git", "GitHub"]
-    },
-    {
-      category: "Database",
+      category: "API & Database",
       icon: "database",
-      skills: ["SQL", "MySQL"]
+      experience: "Professional Experience",
+      skills: [
+        "REST Assured",
+        "Postman",
+        "ReadyAPI",
+        "Playwright API Testing",
+        "SQL",
+        "MySQL",
+        "PostgreSQL"
+      ]
     },
     {
-      category: "Web Technologies",
-      icon: "web",
-      skills: ["HTML", "CSS", "JavaScript"]
+      category: "Development & DevOps Tools",
+      icon: "code",
+      experience: "Professional & Project Experience",
+      skills: [
+        "Git",
+        "GitHub",
+        "Jenkins",
+        "Maven",
+        "Docker",
+        "FastAPI",
+        "HTML",
+        "CSS"
+      ]
     }
   ],
+
 
   // ------------------------------------------------------------
   // PROJECTS — add new projects by pushing another object here
   // ------------------------------------------------------------
+
   projects: [
     {
-      title: "Playwright Test Automation Framework",
-      description: "A UI test automation project built using Playwright and TypeScript to automate web application workflows and validate application behavior.",
-      technologies: ["Playwright", "TypeScript", "Node.js", "Git", "Jenkins"],
+      title: "QualityForge – Insurance QA Platform",
+      status: "In Progress",
+      description: "A full-stack insurance policy management platform being developed to demonstrate backend engineering, database integration, and end-to-end API test automation.",
+      technologies: ["Python", "FastAPI", "PostgreSQL", "Docker", "TypeScript", "Playwright"],
       features: [
-        "UI automation",
-        "Assertions",
-        "Test organization",
-        "HTML test reporting",
-        "Cross-browser testing",
-        "Jenkins CI integration"
+        "REST API development using FastAPI",
+        "PostgreSQL database integration",
+        "Customer CRUD operations",
+        "Reusable Playwright API client and fixtures",
+        "Automated API tests with setup and teardown"
       ],
-      github: "https://github.com/haafiiz/Playwright",
+      github: null,
       demo: null,
-      category: "automation"
+      category: "Software Engineering & QA"
     },
     {
-      title: "API Test Automation Framework",
-      description: "A REST API automation project focused on validating API requests, responses, status codes, response data, and business behavior.",
-      technologies: ["Java", "REST Assured", "JUnit/TestNG", "Maven"],
+      title: "Enterprise Network Simulation",
+      status: "Planned",
+      description: "A practical networking lab planned in Cisco Packet Tracer to explore enterprise network architecture, IP addressing, routing, switching, and connectivity troubleshooting.",
+      technologies: ["Cisco Packet Tracer", "TCP/IP", "IPv4", "Subnetting", "VLAN", "DHCP", "DNS"],
       features: [
-        "REST API testing",
-        "Request validation",
-        "Response validation",
-        "JSON validation",
-        "Negative testing",
-        "Automated test execution"
+        "Network topology design",
+        "Router and switch configuration",
+        "VLAN and inter-VLAN routing",
+        "DHCP and DNS configuration",
+        "Network connectivity testing"
       ],
-      github: "PLACEHOLDER — repository URL",
+      github: null,
       demo: null,
-      category: "automation"
+      category: "Networking"
+    },
+    {
+      title: "Windows Server & Active Directory Lab",
+      status: "Planned",
+      description: "A planned hands-on lab to explore Windows Server administration and centralized identity management in a domain environment.",
+      technologies: ["Windows Server", "Active Directory", "DNS", "Group Policy"],
+      features: [
+        "Domain controller setup",
+        "User and group management",
+        "Domain-joined Windows client",
+        "Group Policy configuration",
+        "Permissions management"
+      ],
+      github: null,
+      demo: null,
+      category: "IT Infrastructure"
+    },
+    {
+      title: "IT Helpdesk & Troubleshooting Lab",
+      status: "Planned",
+      description: "A practical troubleshooting portfolio covering common end-user IT incidents, diagnostic approaches, resolutions, and documentation.",
+      technologies: ["Windows", "Linux", "Networking", "DNS", "DHCP"],
+      features: [
+        "Network connectivity troubleshooting",
+        "DNS and DHCP issue investigation",
+        "Windows performance troubleshooting",
+        "Software installation issues",
+        "Incident documentation"
+      ],
+      github: null,
+      demo: null,
+      category: "IT Support"
+    },
+    {
+      title: "Job Application Tracker",
+      status: "Completed",
+      description: "A responsive web application for managing job applications, tracking recruitment progress, setting follow-up reminders, and analyzing job-search activity.",
+      technologies: ["HTML", "CSS", "JavaScript", "Node.js", "REST API", "SQLite"],
+      features: [
+        "Dashboard and analytics",
+        "Job application management",
+        "Search and filtering",
+        "Follow-up reminders",
+        "REST API and SQLite database"
+      ],
+      github: "https://github.com/haafiiz/Job-Application-Tracker",
+      demo: null,
+      category: "Web Development"
     },
     {
       title: "Fuel at Doorstep",
-      description: "An e-commerce web application for fuel delivery management.",
+      status: "Completed",
+      description: "An e-commerce web application developed for fuel delivery management.",
       technologies: ["HTML", "CSS", "JavaScript", "Bootstrap", "PHP", "MySQL"],
       features: [
         "Customer authentication",
         "Fuel selection and dynamic pricing",
-        "Location/PIN-code validation",
+        "Location and PIN-code validation",
         "Scheduled delivery",
-        "Order tracking and status management",
+        "Order tracking",
         "Admin dashboard"
       ],
       github: "https://github.com/haafiiz/mini-project",
       demo: null,
-      category: "web"
-    },
-    {
-      title: "Job Application Tracker",
-      description: "A responsive full-stack web application for managing job applications, tracking recruitment progress, setting follow-up reminders, and analyzing job-search activity.",
-      technologies: ["HTML", "CSS", "JavaScript", "Progressive Web App (PWA)", "Node.js", "REST API", "SQLite"],
-      features: [
-        "Dashboard & analytics",
-        "Job application CRUD",
-        "Search & advanced filtering",
-        "Follow-up reminders",
-        "REST API",
-        "SQLite database"
-      ],
-      github: "https://github.com/haafiiz/Job-Application-Tracker",
-      demo: null,
-      category: "Web"
-    },
+      category: "Web Development"
+    }
   ],
+
 
   // ------------------------------------------------------------
   // AUTOMATION SHOWCASE — "How I Automate"
   // ------------------------------------------------------------
   automationPipeline: [
-    "Test Scenario", "Test Design", "Automation", "Assertions",
-    "Test Execution", "Reporting", "CI/CD"
+    "Requirements",
+    "Test Design",
+    "Automation",
+    "Execution",
+    "Validation",
+    "Reporting",
+    "Continuous Feedback"
   ],
-
   automationCards: [
-    { title: "UI Automation", detail: "End-to-end browser workflows with Playwright and Selenium." },
-    { title: "API Automation", detail: "Request/response validation with REST Assured and Postman." },
-    { title: "Regression Testing", detail: "Repeatable suites that catch breakage before release." },
-    { title: "Functional Testing", detail: "Verifying behavior against expected requirements." },
-    { title: "Cross-browser Testing", detail: "Consistent behavior across Chromium, Firefox, and WebKit." },
-    { title: "Test Reporting", detail: "Readable HTML reports for fast triage of failures." },
-    { title: "CI/CD Integration", detail: "Tests wired into Jenkins pipelines for continuous feedback." }
+    {
+      title: "UI Test Automation",
+      icon: "computer",
+      detail: "Developing and maintaining end-to-end browser automation using Playwright, Selenium, and reusable framework components."
+    },
+    {
+      title: "API Testing & Automation",
+      icon: "api",
+      detail: "Validating REST APIs, business responses, application integrations, and API-based test data setup."
+    },
+    {
+      title: "Functional & Regression Testing",
+      icon: "checklist",
+      detail: "Validating business requirements and critical application workflows through manual and automated testing."
+    },
+    {
+      title: "Database Validation",
+      icon: "database",
+      detail: "Using SQL queries to verify data integrity, backend transactions, and consistency across applications."
+    },
+    {
+      title: "Defect Investigation",
+      icon: "bug",
+      detail: "Investigating application failures, reproducing defects, analyzing test results, and tracking issues through JIRA."
+    },
+    {
+      title: "CI/CD Integration",
+      icon: "pipeline",
+      detail: "Executing automated smoke and regression suites through Jenkins for continuous quality feedback."
+    },
+    {
+      title: "Test Reporting",
+      icon: "report",
+      detail: "Analyzing execution results, documenting defects, and communicating application quality to stakeholders."
+    },
+    {
+      title: "AI-Assisted Testing",
+      icon: "ai",
+      detail: "Using Claude and Microsoft Copilot to support test scenario analysis, test case generation, and automation development."
+    }
   ],
 
   // ------------------------------------------------------------
-  // CAREER JOURNEY — vertical timeline
-  // No formal employment history is being asserted here; this
-  // section intentionally centers project-based experience.
-  // Add a formal role by pushing an object with the same shape.
   // ------------------------------------------------------------
+  // CAREER JOURNEY — professional experience and independent projects
+  // ------------------------------------------------------------
+  // ------------------------------------------------------------
+
   careerJourney: [
     {
       organization: "Cognizant",
-      role: "Programmer Analyst",
+      role: "Software Development Engineer in Test (SDET)",
       duration: "Oct 2024 - Present",
-      responsibilities: [
-        "Designed and executed functional, integration, and regression test cases across web and API applications.",
-        "Built UI automation suites using Selenium, Playwright, and Cucumber (BDD) with Page Object Model.",
-        "Automated API testing with REST Assured and Postman, cutting manual regression time by 35–40%.",
-        "Validated backend data via SQL and cross-checked API responses against database records.",
-        "Owned defect lifecycle in JIRA (150+ defects) and integrated automation into Jenkins CI/CD pipelines.",
-        "Led GenAI-assisted testing adoption, reducing test design time by 20%."
+      location: "Kochi, India",
+      achievements: [
+        {
+          value: "75+",
+          label: "Tests Migrated"
+        },
+        {
+          value: "150+",
+          label: "Defects Managed"
+        },
+        {
+          value: "35–40%",
+          label: "Regression Effort Reduction"
+        }
       ],
-      technologies: ["Playwright", "Selenium", "REST Assured", "Postman", "ReadyAPI", "Java", "SQL", "TestNG", "Cucumber", "Jenkins", "JIRA", "Git"]
+      responsibilities: [
+        "Worked on enterprise insurance applications, covering policy creation workflows and integrations across multiple applications.",
+        "Performed functional, integration, regression, and exploratory testing throughout the software development lifecycle.",
+        "Developed and maintained UI automation using Selenium and Playwright, including migration of 75+ test cases from Selenium to Playwright.",
+        "Validated REST APIs using REST Assured, Postman, and ReadyAPI, including business data validation and API-based test data setup.",
+        "Performed backend data validation using SQL across MySQL and PostgreSQL databases.",
+        "Managed defect identification, reporting, tracking, and verification in JIRA, contributing to 150+ defects.",
+        "Collaborated with developers, business stakeholders, and QA team members in Agile/Scrum delivery.",
+        "Used Claude and Microsoft Copilot to assist with test scenario analysis and test case generation."
+      ],
+      technologies: [
+        "Playwright",
+        "Selenium",
+        "TypeScript",
+        "JavaScript",
+        "Java",
+        "REST Assured",
+        "Postman",
+        "ReadyAPI",
+        "SQL",
+        "MySQL",
+        "PostgreSQL",
+        "TestNG",
+        "Cucumber",
+        "Jenkins",
+        "JIRA",
+        "Git"
+      ]
     },
-    {
-      organization: "Independent Projects",
-      role: "QA & Automation Practice",
-      duration: "Ongoing",
-      responsibilities: [
-        "Designed and built UI automation frameworks with Playwright and Selenium",
-        "Built API test suites with REST Assured and Postman covering request, response, and negative-path validation",
-        "Integrated test suites into Jenkins for continuous execution and HTML reporting"
-      ],
-      technologies: ["Playwright", "Selenium", "REST Assured", "Java", "TypeScript", "Jenkins"]
-    }
+
   ],
+
 
   // ------------------------------------------------------------
   // EDUCATION
   // ------------------------------------------------------------
   education: {
     degree: "B.Tech in Computer Science and Engineering",
-    institution: "APJ Abdul Kalam Technological University - KTU",
+    institution: "APJ Abdul Kalam Technological University (KTU)",
     graduationYear: "2024",
     coursework: [
-      "Software Engineering",
-      "Object-Oriented Programming",
-      "Database Management Systems",
-      "Data Structures & Algorithms",
       "Computer Networks",
       "Operating Systems",
-      "Cyber Security"
+      "Cyber Security",
+      "Database Management Systems",
+      "Software Engineering",
+      "Object-Oriented Programming",
+      "Data Structures & Algorithms"
     ]
   },
 
@@ -234,10 +409,12 @@ const SITE_DATA = {
       name: "Claude Certified Associate - Foundations",
       issuer: "Anthropic",
       year: "2026",
+      featured: true,
+      type: "Professional Certification",
       link: "https://www.credly.com/badges/5f6660e7-bd39-4a03-bdd5-31a0e4f91cde"
     },
     {
-      name: "Al Fluency Framework & Foundations",
+      name: "AI Fluency Framework & Foundations",
       issuer: "Anthropic",
       year: "2026",
       link: "https://verify.skilljar.com/c/arkvfrg86kg6"
@@ -280,15 +457,18 @@ const SITE_DATA = {
   // add repos here as they're published.
   // ------------------------------------------------------------
   github: {
+    name: "Hafis Sabeer",
+    username: "haafiiz",
     profileUrl: "https://github.com/haafiiz",
-    featuredRepos: [
-      {
-        name: "Job Application Tracker",
-        description: "A responsive full-stack web application for managing job applications, tracking recruitment progress, setting follow-up reminders, and analyzing job-search activity. The application provides a centralized way to record applications, monitor their current status, search and filter opportunities, and keep track of upcoming reminders.",
-        technologies: [
-          "HTML", "CSS", "JavaScript", "Progressive Web App (PWA)", "Node.js", "REST API", "SQLite"],
-        link: "https://github.com/haafiiz/Job-Application-Tracker"
-      }
+    repositoriesUrl: "https://github.com/haafiiz?tab=repositories",
+
+    description: "A collection of personal projects, automation frameworks, technical experiments, and hands-on learning.",
+
+    interests: [
+      "Test Automation",
+      "Software Development",
+      "IT Infrastructure",
+      "Networking"
     ]
   }
 };
