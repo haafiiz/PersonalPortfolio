@@ -141,8 +141,8 @@
     const grid = document.getElementById("projectsGrid");
 
     const statusOrder = {
-      "In Progress": 0,
-      "Completed": 1,
+      "Completed": 0,
+      "In Progress": 1,
       "Planned": 2
     };
 
@@ -152,11 +152,16 @@
       "Planned": "status-planned"
     };
 
-    const projects = [...d.projects].sort(
-      (a, b) =>
+    const projects = [...d.projects].sort((a, b) => {
+      const aHasDemo = safeHref(a.demo, null) ? 1 : 0;
+      const bHasDemo = safeHref(b.demo, null) ? 1 : 0;
+
+      return (
+        bHasDemo - aHasDemo ||
         (statusOrder[a.status] ?? 99) -
         (statusOrder[b.status] ?? 99)
-    );
+      );
+    });
 
     grid.innerHTML = projects.map(p => {
       const ghHref = safeHref(p.github, null);

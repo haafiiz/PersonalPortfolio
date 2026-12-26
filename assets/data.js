@@ -234,20 +234,32 @@ const SITE_DATA = {
       category: "IT Support"
     },
     {
-      title: "Job Application Tracker",
+      title: "JobWise – Job Application Tracker",
       status: "Completed",
-      description: "A responsive web application for managing job applications, tracking recruitment progress, setting follow-up reminders, and analyzing job-search activity.",
-      technologies: ["HTML", "CSS", "JavaScript", "Node.js", "REST API", "SQLite"],
+      description: "A full-stack, installable web application for managing job applications, tracking recruitment progress, and organizing follow-up reminders, with an interactive public demo deployed on Render.",
+      technologies: [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Node.js",
+        "SQLite",
+        "REST API",
+        "PWA",
+        "Render"
+      ],
       features: [
-        "Dashboard and analytics",
-        "Job application management",
-        "Search and filtering",
-        "Follow-up reminders",
-        "REST API and SQLite database"
+        "Interactive dashboard and recruitment analytics",
+        "Complete application CRUD, search, filtering and sorting",
+        "Isolated visitor sessions with temporary SQLite databases",
+        "REST API security hardening and input validation",
+        "Atomic database transactions and rollback protection",
+        "Installable PWA with responsive design",
+        "70/70 selected regression checks passed",
+        "Cloud deployment with automatic Git-based deployments"
       ],
       github: "https://github.com/haafiiz/Job-Application-Tracker",
-      demo: null,
-      category: "Web Development"
+      demo: "https://jobwise-demo.onrender.com",
+      category: "Full-Stack Development & QA"
     },
     {
       title: "Fuel at Doorstep",
