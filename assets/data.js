@@ -41,7 +41,7 @@ const SITE_DATA = {
         "Networking",
         "IT Operations"
       ],
-      path: null
+      path: "resume/Hafis_Sabeer_Resume_IT.pdf"
     },
     {
       title: "Software Quality & Engineering",
@@ -187,8 +187,8 @@ const SITE_DATA = {
     },
     {
       title: "Enterprise Network Simulation",
-      status: "Planned",
-      description: "A practical networking lab planned in Cisco Packet Tracer to explore enterprise network architecture, IP addressing, routing, switching, and connectivity troubleshooting.",
+      status: "In Progress",
+      description: "A practical networking lab being developed in Cisco Packet Tracer to explore enterprise network architecture, IP addressing, routing, switching, and connectivity troubleshooting.",
       technologies: ["Cisco Packet Tracer", "TCP/IP", "IPv4", "Subnetting", "VLAN", "DHCP", "DNS"],
       features: [
         "Network topology design",
